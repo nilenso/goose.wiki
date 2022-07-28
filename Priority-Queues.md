@@ -3,7 +3,9 @@ Jobs differ from one-another in terms of:
 - Time of execution
 - Failure rates
 
-To handle different types of jobs, Goose allows configuration of custom queues. By default, all jobs go to `goose.defaults/default-queue` i.e. `default`. To change this, use `:queues` option.
+To handle different types of jobs, Goose allows configuration of custom queues. By default, all jobs go to `default` queue. To change this, use `:queue` option.
+
+> Note: Custom queue name cannot be `scheduled-jobs` or `dead-jobs` as Goose uses them internally.
 
 ### Usage
 
