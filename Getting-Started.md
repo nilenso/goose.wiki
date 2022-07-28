@@ -1,1 +1,40 @@
-.
+### System Requirements
+- Clojure >= 1.11.0
+- Redis
+
+### Adding Goose as a dependency
+> Clojure CLI/deps.edn
+```clojure
+com.nilenso/goose {:mvn/version "0.1"}
+```
+> Leiningen/Boot
+```clojure
+[com.nilenso/goose "0.1"]
+```
+
+### Enqueuing a job
+```clojure
+(ns my-app
+  (:require [goose.client :as c]))
+
+(defn my-fn
+  [arg1 arg2]
+  (println "my-fn called with" arg1 arg2))
+
+(c/perform-async c/default-opts `my-fn "foo" :bar)
+```
+
+### Dequeuing a job
+```clojure
+(ns my-worker
+  (:require [goose.worker :as w]))
+
+(let [worker (w/start w/default-opts)]
+  ; ... listen for SIGINT or SIGTERM ...
+  (w/stop worker))
+```
+
+## Advanced Steps
+Refer to relevant wikis for Broker Config, Worker Config, Scheduling a Job, Error Handling & Retries, Middleware [linked on the home page](https://github.com/nilenso/goose/wiki).
+
+Goose Jobs can be [managed using API](https://github.com/nilenso/goose/wiki/API) as well.
