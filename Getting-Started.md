@@ -17,6 +17,8 @@ com.nilenso/goose {:mvn/version "0.1"}
 (ns my-app
   (:require [goose.client :as c]))
 
+; Supply a fully-qualified function symbol for enqueuing.
+; Args to perform-async are variadic.
 (defn my-fn
   [arg1 arg2]
   (println "my-fn called with" arg1 arg2))
@@ -29,6 +31,7 @@ com.nilenso/goose {:mvn/version "0.1"}
 (ns my-worker
   (:require [goose.worker :as w]))
 
+; my-app namespace should be resolvable.
 (let [worker (w/start w/default-opts)]
   ; ... listen for SIGINT or SIGTERM ...
   (w/stop worker))
