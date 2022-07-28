@@ -1,6 +1,6 @@
 ### System Requirements
 - Clojure >= 1.11.0
-- Redis
+- Redis >= 2.0.0
 
 ### Adding Goose as a dependency
 > Clojure CLI/deps.edn
