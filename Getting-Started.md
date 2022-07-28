@@ -13,6 +13,8 @@ com.nilenso/goose {:mvn/version "0.1"}
 ```
 
 ### Enqueuing a job
+- Provide args to `perform-async` like you'd when calling `my-fn`
+- Goose supports args which are [serializable by Nippy](https://github.com/ptaoussanis/nippy#deserializing)
 ```clojure
 (ns my-app
   (:require [goose.client :as c]))
