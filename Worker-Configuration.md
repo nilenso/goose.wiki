@@ -8,6 +8,9 @@ Refer to relevant wikis for Worker queue, Scheduler config, Monitoring & Statsd 
 
 ### Usage
 ```clojure
+(ns my-ns
+  (:require [goose.worker :as w]))
+
 (def worker-opts
   (assoc w/default-opts
     :threads 10
