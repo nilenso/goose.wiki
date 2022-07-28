@@ -15,7 +15,7 @@ Pool Opts can be `:none`, a map of [Jedis pool configs](https://github.com/redis
 
 ### Usage
 ```clojure
-(ns goose.my-ns
+(ns my-ns
   (:require
     [goose.client :as c]
     [goose.defaults :as d]
