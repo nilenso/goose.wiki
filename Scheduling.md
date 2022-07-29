@@ -5,6 +5,9 @@ For jobs to be performed in future, Goose provides 2 options:
 
 ### Adjusting Polling interval
 By default, Goose polls for scheduled jobs every 5 seconds. To modify this interval, use `:scheduler-polling-interval-sec` option.
+- To reduce load on Redis, Goose coordinates between multiple processes to only poll scheduled jobs once in an interval
+  - All worker processes must be configured with same value of `:scheduler-polling-interval-sec`
+  - Different configs will result in higher variance
 
 ### Nuances
 - When a job is due for execution, Scheduler enqueues a job instead of executing it
@@ -15,7 +18,6 @@ By default, Goose polls for scheduled jobs every 5 seconds. To modify this inter
 - Scheduling a job in past will result in immediate execution
 - Moving a job from sorted set to execution queue is reliable
   - Goose performs this inside a transaction
-
 
 ### Usage
 ```clojure
