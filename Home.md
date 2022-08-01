@@ -1,7 +1,7 @@
 Goose is a Simple, Reliable & Scalable background processing library for Clojure.
 
 - [[Getting Started]]
-- Advanced Configuration
+- Advanced Config
   - [[Brokers]]
     - [[Redis Config]]
   - [[Worker Config]]
