@@ -3,7 +3,9 @@ StatsD is enabled by default & emits metrics to `localhost:8125`. To configure i
 - `:host`, `:port`, `:sample-rate` & `:tags` could also be configured
 
 ```clojure
-(require '[goose.statsd :as statsd])
+(ns my-worker
+  (:require [goose.statsd :as statsd]))
+
 (def my-statsd-opts
   (assoc statsd/default-opts
     :sample-rate 0.5
@@ -11,6 +13,7 @@ StatsD is enabled by default & emits metrics to `localhost:8125`. To configure i
 (def worker-opts (assoc w/default-opts :statsd-opts my-statsd-opts))
 
 (let [worker (w/start worker-opts)]
+  ; ... listen for SIGINT or SIGTERM ...
   (w/stop worker)
   (shutdown-agents))
 ```
