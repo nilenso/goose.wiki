@@ -20,6 +20,8 @@ Goose has provision for middlewares which can run before/after execution of a Jo
     ; Be careful when modifying fields of opts/job.
     (let [result (next opts job)]
       (log/info result))))
+
+(w/start (assoc w/default-opts :middlewares my-middleware))
 ```
 
 ### Nuances
