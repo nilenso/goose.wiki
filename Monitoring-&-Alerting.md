@@ -31,13 +31,11 @@ StatsD is enabled by default & emits metrics to `localhost:8125`. To configure i
 | goose.jobs.success           | count  | Count of successful jobs |
 | goose.jobs.failure           | count  | Count of failed jobs |
 | goose.jobs.recovered         | count  | Count of orphan jobs which were recovered |
-| goose.execution.latency      | timing | Latency(in ms) between enqueue & execution |
-| goose.scheduled.latency      | timing | Latency(in ms) between schedule & execution |
-| goose.retry.latency          | timing | Latency(in ms) between retry-time & execution |
+| goose.execution.latency      | timing | Latency(in ms) between enqueue -> start of execution |
+| goose.scheduled.latency      | timing | Latency(in ms) between theoretical schedule time -> start execution |
+| goose.retry.latency          | timing | Latency(in ms) between theoretical retry time -> start of execution |
 | goose.job.execution_time     | timing | Time taken to execute a job(in ms) |
 
 
 ### Support for Prometheus
 Users of Prometheus can use [statsd-exporter](https://github.com/prometheus/statsd_exporter) to ingest Goose metrics.
-
-
