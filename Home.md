@@ -1,19 +1,31 @@
 Goose is a Simple, Reliable & Scalable background processing library for Clojure.
 
 - [[Getting Started]]
+- [[Message Brokers]]
+  - [[RabbitMQ]]
+  - [[Redis]]
+  - [[Guide to Custom Broker Plugin]]
+- [[Job Lifecycle]]
+- [[Priority Queues]]
+- [[Scheduling]]
+- [Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
+- [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)
+  - [[Guide to Custom Metrics Plugin]]
+- [[Production Readiness]]
+  - [[RabbitMQ - Production Readiness]]
+  - [[Redis - Production Readiness]]
+  - [[Troubleshooting]]
+- [[Specs]]
+- [[Middlewares]]
+- [[API]]
+
+## Low-level Details
+- [[Reliability]]
+- [[Glossary]]
+
+### Remove/copy-pasted these
+- [[Best Practices]]
 - Advanced Config
   - [[Brokers]]
     - [[Redis Config]]
   - [[Worker Config]]
-- [[Priority Queues]]
-- [[Scheduling]]
-- [Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
-- [[Best Practices]]
-- [[Specs]]
-- [[Middlewares]]
-- [[API]]
-- [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)
-
-## Low-level Details
-- [[Glossary]]
-
