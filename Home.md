@@ -7,7 +7,8 @@ Goose is a Simple, Reliable & Scalable background processing library for Clojure
   - [[Guide to Custom Message Broker Integration]]
 - [[Job Lifecycle]]
 - [[Priority Queues]]
-- [[Scheduling]]
+- [[Scheduled Jobs]]
+- [[Periodic Jobs]]
 - [Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
 - [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)
   - [[Guide to Custom Metrics Backend]]
@@ -24,6 +25,7 @@ Goose is a Simple, Reliable & Scalable background processing library for Clojure
 - [[Glossary]]
 
 ### Remove/copy-pasted these
+- [[Scheduling]]
 - [[Best Practices]]
 - Advanced Config
   - [[Brokers]]
