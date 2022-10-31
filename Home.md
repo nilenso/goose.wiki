@@ -1,4 +1,4 @@
-Goose is a Simple, Reliable & Scalable background processing library for Clojure.
+Goose is a *Reliable, Pluggable & Scalable* background job processing library for Clojure.
 
 - [[Getting Started]]
 - [[Message Brokers]]
