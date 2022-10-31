@@ -23,11 +23,3 @@ Goose is a *Reliable, Pluggable & Scalable* background job processing library fo
 ## Low-level Details
 - [[Reliability]]
 - [[Glossary]]
-
-### Remove/copy-pasted these
-- [[Scheduling]]
-- [[Best Practices]]
-- Advanced Config
-  - [[Brokers]]
-    - [[Redis Config]]
-  - [[Worker Config]]
