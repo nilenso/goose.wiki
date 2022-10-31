@@ -2,6 +2,8 @@
 
 Redis Message Broker supports all the features of Goose
 
+Redis connection opts need `:url` & `:pool-opts`.
+
 ### URL
 [Reference for URL Syntax](https://github.com/lettuce-io/lettuce-core/wiki/Redis-URI-and-connection-details#uri-syntax)
 
@@ -10,7 +12,7 @@ Pool Opts can be `:none`, a map of [Jedis pool configs](https://github.com/redis
 
 ### Usage
 ```Clojure
-(ns my-app
+(ns redis-broker
   (:require
     [goose.brokers.redis.broker :as redis]
     [goose.client :as c]
