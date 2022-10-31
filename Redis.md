@@ -29,5 +29,4 @@ Pool Opts can be `:none`, a map of [Jedis pool configs](https://github.com/redis
       ;; Use client/worker opts for enqueuing/dequeuing jobs.
       client-opts (assoc c/default-opts :broker redis-producer)
       worker-opts (assoc w/default-opts :broker redis-consumer)])
-
 ```
