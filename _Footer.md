@@ -1,4 +1,5 @@
 [[Home]]
+ | [[Basic Setup]]
  | [[Getting Started]]
  | [[RabbitMQ]]
  | [[Redis]]
