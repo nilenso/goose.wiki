@@ -25,7 +25,7 @@ For jobs to be performed at a desired time, Goose provides 2 options:
 - Delayed messages are stored on a single-node. Losing that node will result in data loss
 - Does not scale for for 1,000,000+ delayed messages
 - Refer to [Delayed Message Plugin's README](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange#limitations) for more details
-- Delayed Message Plugin was chosen because it serves 90% use-cases. If there's a compelling case against it, we can implement scheduling using [NServiceBus](https://docs.particular.net/transports/rabbitmq/delayed-delivery). It is scalable, has lesser limitations; but more complicated to implement
+- Delayed Message Plugin was chosen because it serves 90% use-cases. If there's a compelling case against it, we are open to implement scheduling using [NServiceBus](https://docs.particular.net/transports/rabbitmq/delayed-delivery). It is scalable, has lesser limitations; but more complicated to implement
 
 ## Usage
 ```Clojure
