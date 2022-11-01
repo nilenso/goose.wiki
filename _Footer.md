@@ -1,0 +1,9 @@
+[[Home]]
+ | [[Getting Started]]
+ | [[RabbitMQ]]
+ | [[Redis]]
+ | [Error Handling](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
+ | [[Production Readiness]]
+ | [[Troubleshooting]]
+
+Need help? [Open an issue](https://github.com/nilenso/goose/issues/new) or ping us on [#goose @Clojurians slack](https://clojurians.slack.com/channels/goose).
