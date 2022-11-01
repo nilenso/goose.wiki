@@ -18,7 +18,8 @@ com.nilenso/goose {:mvn/version "0.3.0"}
 
 ### Enqueuing a job
 - Provide args to `perform-async` like you'd when calling `my-fn`
-- Goose supports args which are [serializable by Nippy](https://github.com/ptaoussanis/nippy#deserializing)
+- Args must be [serializable by Nippy](https://github.com/ptaoussanis/nippy#deserializing)
+  - Nippy serialization can be [extended to custom types](https://github.com/ptaoussanis/nippy#custom-types-v21)
 ```Clojure
 (ns my-app
   (:require
