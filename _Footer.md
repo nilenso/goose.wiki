@@ -1,10 +1,8 @@
 [[Home]]
- | [[Basic Setup]]
  | [[Getting Started]]
  | [[RabbitMQ]]
  | [[Redis]]
-
-[Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
+ | [Error Handling](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
  | [Monitoring](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)
  | [[Production Readiness]]
  | [[Troubleshooting]]
