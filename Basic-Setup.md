@@ -16,4 +16,4 @@ Goose natively supports RabbitMQ & Redis. Users can integrate their implementati
 
 Goose worker dequeues jobs & executes them. Enqueued functions must be in the resolvable of the worker for execution.
 
-Depending on the broker, a worker will have to perform additional tasks including but not limited to: enqueue scheduled & periodic jobs due for execution, retry failed jobs, replay orphan jobs, etc.
+Depending on the broker, a worker will have to perform additional tasks including, but not limited to: enqueue scheduled & periodic jobs due for execution, retry failed jobs, replay orphan jobs, etc.
