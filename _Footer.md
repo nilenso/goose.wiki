@@ -4,7 +4,6 @@
  | [[RabbitMQ]]
  | [[Redis]]
  | [Error Handling](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
- | [Monitoring](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)
  | [[Production Readiness]]
  | [[Troubleshooting]]
 
