@@ -22,7 +22,7 @@ We recommend `sync` strategy with backoff+retries as they'll handle 90% use-case
 
 ## Return Listener
 
-Due to manual deletion of queues, some messages might be unroutable and can be handled via `:return-listener` key. If a return-listener isn't defined, these messages will be dropped silently. Goose [wraps Langohr's return listener](https://github.com/nilenso/goose/blob/0.3.0/src/goose/brokers/rmq/return_listener.clj#L12) which has 6 params & creates a map of them which gets passed to user's handler.
+Due to manual deletion of queues, some messages might be unroutable and can be handled via `:return-listener` key. If a return-listener isn't defined, these messages will be dropped silently. Goose [wraps Langohr's return listener](https://github.com/nilenso/goose/blob/0.3.0/src/goose/brokers/rmq/return_listener.clj#L10) which has 6 params & creates a map of them which gets passed to user's handler.
 
 ## Shutdown Listener
 
