@@ -1,6 +1,6 @@
-> **NOTE**: Min version is 6.2.0, because multiple commands are deprecated post that.
+> **NOTE**: Minimum version is 6.2.0, because multiple commands are deprecated post that.
 
-Redis Message Broker supports all the features of Goose
+Redis Message Broker supports all the features of Goose.
 
 Redis connection opts need `:url` & `:pool-opts`.
 
