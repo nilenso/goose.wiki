@@ -5,14 +5,14 @@ Jobs differ from one-another in terms of:
 
 To handle different types of jobs, Goose allows configuration of custom queues via `:queue` key in client & worker opts.
 
-### Nuances
+## Nuances
 - A single worker process only executes job from 1 queue
   - Spawn multiple worker processes to execute jobs from multiple queues
 - Queue name cannot be `scheduled-jobs`, `cron-entries`, `cron-schedules` or `dead-jobs` as Goose uses them internally
 - Failed jobs can be routed to a [different retry queue](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries#different-retry-queue)
 
 
-### Usage
+## Usage
 
 ```Clojure
 (ns priority-queues
