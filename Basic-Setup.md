@@ -1,4 +1,4 @@
-Goose helps scale an application by enabling background processing. Infra consists of 3 parts ideally deployed separately:
+Goose helps scale an application by enabling background processing. Infra consists of 3 parts; ideally deployed separately:
 
 ## Client
 
