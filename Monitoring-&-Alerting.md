@@ -23,7 +23,7 @@ StatsD is enabled by default & emits metrics to `localhost:8125`. To configure i
 ### Goose Metrics
 | Metric                   | Type   | Description |
 | ------------------------ | ------ | --- |
-| enqueued.<my-queue>.size | gauge  | Count of jobs in `my-queue` |
+| enqueued.\<my-queue\>.size | gauge  | Count of jobs in `my-queue` |
 | total_enqueued.size      | gauge  | Total count of all jobs |
 | scheduled_queue.size     | gauge  | Count of scheduled jobs |
 | periodic_jobs.size       | gauge  | Count of cron jobs |
