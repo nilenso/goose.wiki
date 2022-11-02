@@ -13,9 +13,9 @@ Goose is a *Reliable, Pluggable & Scalable* background job processing library fo
 - [Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
 - [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)
   - [[Guide to Custom Metrics Backend]]
-- [[Specs]]
 - [[Middlewares]]
 - [[API]]
+- [[Specs]]
 - [[Production Readiness]]
   - [RabbitMQ](https://github.com/nilenso/goose/wiki/RabbitMQ-Production-Readiness)
   - [Redis](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)
