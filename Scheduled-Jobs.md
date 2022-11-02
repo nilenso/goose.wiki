@@ -1,4 +1,3 @@
-## Scheduling a job
 For jobs to be performed at a desired time, Goose provides 2 options:
 - Absolute: `perform-at`
 - Relative: `perform-in-sec`
