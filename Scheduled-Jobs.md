@@ -1,6 +1,6 @@
 For jobs to be performed at a desired time, Goose provides 2 options:
-- Absolute: `perform-at`
-- Relative: `perform-in-sec`
+- Absolute: [`perform-at`](https://cljdoc.org/d/com.nilenso/goose/0.3.0/api/goose.client#perform-at)
+- Relative: [`perform-in-sec`](https://cljdoc.org/d/com.nilenso/goose/0.3.0/api/goose.client#perform-in-sec)
 
 ## Adjusting Polling interval
 - RabbitMQ has native support for scheduled message delivery & doesn't need a polling interval
