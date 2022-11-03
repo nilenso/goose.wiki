@@ -61,8 +61,10 @@ Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs ar
     [goose.brokers.redis.broker :as redis]
     [goose.brokers.rmq.broker :as rmq]))
 
-;;; `new-producer` must be used as a broker to APIs, because
-;;; they are used Client-side & need initialization of a broker.
+;;; Both Producer/Consumer satisfy broker protocol.
+;;; However, only Producer initializes the broker.
+;;; Consumer simply stores broker config for the worker.
+;;; Hence, provide a Producer, not a Consumer to API functions.
 (def redis-producer (redis/new-producer redis/default-opts))
 (def rmq-producer (rmq/new-producer rmq/default-opts))
 ```
@@ -77,14 +79,13 @@ Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs ar
 ;=> 9
 
 ; Find 5 jobs of function "my-fn"
-(defn pattern-match? [job]
-  (= (:execute-fn-sym job) 'my-app/my-fn))
-(def limit 5)
-(enqueued-jobs/find-by-pattern redis-producer pattern-match? limit)
+(let [pattern-match? (fn [job] (= (:execute-fn-sym job) 'my-app/my-fn))
+      limit 5]
+  (enqueued-jobs/find-by-pattern redis-producer pattern-match? 1))
 ;=> ({...} Sequence of Jobs {...})
 
 (let [async-job (enqueued-jobs/find-by-id redis-producer "queue-2" "092b5257-6a18-4048-b601-a88f16a13f87")]
-  (enqueued-jobs-jobs/prioritise-execution redis-producer async-job))
+  (enqueued-jobs/prioritise-execution redis-producer async-job))
 ```
 
 > Scheduled Jobs
