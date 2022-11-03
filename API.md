@@ -1,75 +1,135 @@
-Goose exposes an API to manage Enqueued, Scheduled & Dead Jobs. The API is in the form of functions.
+Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs are in the form of functions.
 
 > **Note**: API is meant to be used manually & under supervision. Some operations are not scalable and should not be used in an automated fashion as part of an unmonitored script.
 
-## Enqueued Jobs
-- List all Queues
-- Size of a Queue
-- Find a Job by ID
-- Find Job/s by pattern
-- Prioritize execution of a Job
-- Delete a Job
-- Delete all Jobs in a Queue
+## List of all APIs
+- Read/Update/Delete APIs aren't feasible in RabbitMQ because you cannot traverse a queue
+- Enable RabbitMQ's [Management Plugin](https://www.rabbitmq.com/management.html#getting-started) for managing nodes, cluster & queues
 
-## Scheduled Jobs
-- Size of Scheduled Jobs
-- Find a Scheduled Job by ID
-- Find Scheduled  Job/s by pattern
-- Execute a Scheduled Job now
-  - By enqueuing it to front of queue
-- Delete a Scheduled Job
-- Delete all Scheduled Jobs
+<table>
+<tr>
+  <th>API</th>
+  <th width="25%" align="center">Redis</th>
+  <th width="25%">RabbitMQ</th>
+</tr>
 
-## Dead Jobs
-- Size of Dead Jobs
-- Find a Dead Job by ID
-- Find Dead Job/s by pattern
-- Re-enqueue a Dead Job for Execution
-- Delete a Dead Job
-- Delete Dead Jobs older than a certain time
-- Delete all Dead Jobs
+<tr><td colspan="3"><b>Enqueued Jobs</b></td></tr>
+<tr><td><code>list-all-queues</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>size</code></td><td align="center">✅</td><td align="center">✅</td></tr>
+<tr><td><code>find-by-id</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>find-by-pattern</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>prioritise-execution</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>delete</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>purge</code></td><td align="center">✅</td><td align="center">✅</td></tr>
+
+<tr><td colspan="3"><b>Scheduled Jobs</b></td></tr>
+<tr><td><code>size</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>find-by-id</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>find-by-pattern</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>prioritise-execution</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>delete</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>purge</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+
+<tr><td colspan="3"><b>Periodic/Cron Jobs</b></td></tr>
+<tr><td><code>size</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>find-by-name</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>delete</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>purge</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+
+<tr><td colspan="3"><b>Dead Jobs</b></td></tr>
+<tr><td><code>size</code></td><td align="center">✅</td><td align="center">✅</td></tr>
+<tr><td><code>pop</code></td><td align="center">✅</td><td align="center">✅</td></tr>
+<tr><td><code>find-by-id</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>find-by-pattern</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>replay-job</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>replay-n-jobs</code></td><td align="center">✅</td><td align="center">✅</td></tr>
+<tr><td><code>delete</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>delete-older-than</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>purge</code></td><td align="center">✅</td><td align="center">✅</td></tr>
+
+</table>
 
 ## Usage
-```clojure
-(ns my-ns
+### Setup
+```Clojure
+(ns goose-api
   (:require
-    [goose.brokers.redis.client :as redis-client]
+    [goose.api.cron-jobs :as cron-jobs]
     [goose.api.dead-jobs :as dead-jobs]
     [goose.api.enqueued-jobs :as enqueued-jobs]
-    [goose.api.scheduled-jobs :as scheduled-jobs]))
+    [goose.api.scheduled-jobs :as scheduled-jobs]
+    [goose.brokers.redis.broker :as redis]
+    [goose.brokers.rmq.broker :as rmq]))
 
-(def broker-opts redis-client/default-opts)
+(def redis-producer (redis/new-producer redis/default-opts))
+(def rmq-producer (rmq/new-producer rmq/default-opts))
+```
 
-(enqueued-jobs/list-all-queues broker-opts)
+### Redis
+> Enqueued Jobs
+```Clojure
+(enqueued-jobs/list-all-queues redis-producer)
 ;=> ("queue-1" "queue-2")
 
-(enqueued-jobs/size broker-opts "queue-1")
-(scheduled-jobs/size broker-opts)
-(dead-jobs/size broker-opts)
+(enqueued-jobs/size redis-producer "queue-1")
 ;=> 9
 
-(enqueued-jobs/find-by-id broker-opts "queue-2" "092b5257-6a18-4048-b601-a88f16a13f87")
-(scheduled-jobs/find-by-id broker-opts "6f606a70-667d-4401-a171-845e0c971b7e")
-(dead-jobs/find-by-id broker-opts "946f9d97-b276-4a65-844f-662050d71f32")
-;=> {... map of job ...}
-
-; Find scheduled-jobs of function "my-scheduled-job"
+; Find 5 jobs of function "my-fn"
 (defn pattern-match? [job]
-  (= (:execute-fn-sym job) 'my-app/my-scheduled-fn))
-(def limit 10)
-(scheduled-jobs/find-by-pattern broker-opts pattern-match? limit)
+  (= (:execute-fn-sym job) 'my-app/my-fn))
+(def limit 5)
+(enqueued-jobs/find-by-pattern redis-producer pattern-match? limit)
 ;=> ({...} Sequence of Jobs {...})
 
-(enqueued-jobs-jobs/prioritise-execution broker-opts job-1)
-(scheduled-jobs/prioritise-execution broker-opts job-2)
-(dead-jobs/re-enqueue-for-execution broker-opts job-3)
-;=> [["OK" "QUEUED" "QUEUED"] [1 1]]
+(let [async-job (enqueued-jobs/find-by-id redis-producer "queue-2" "092b5257-6a18-4048-b601-a88f16a13f87")]
+  (enqueued-jobs-jobs/prioritise-execution redis-producer async-job))
+```
 
-(enqueued-jobs/delete broker-opts job-1)
-(scheduled-jobs/delete-all broker-opts)
-;=> true/false
+> Scheduled Jobs
+```Clojure
+(let [scheduled-job (scheduled-jobs/find-by-id redis-producer "6f606a70-667d-4401-a171-845e0c971b7e")]
+  (scheduled-jobs/prioritise-execution redis-producer scheduled-job))
+```
+
+> Periodic/Cron Jobs
+```Clojure
+(cron-jobs/find-by-name redis-producer "my-periodic-job")
+;=> {... map of cron entry ...}
+
+;; Cron Jobs can be updated by re-registering a cron-entry using `goose.client/perform-every`
+
+(cron-jobs/delete redis-producer "my-periodic-job")
+;=> true
+```
+
+> Dead Jobs
+```Clojure
+(dead-jobs/pop redis-producer)
+;=> {... map of job ...}
+
+(let [dead-job (dead-jobs/find-by-id redis-producer "946f9d97-b276-4a65-844f-662050d71f32")]
+  (dead-jobs/replay-job redis-producer dead-job))
+
+(dead-jobs/replay-n-jobs redis-producer 20)
+;=> 20
 
 ; NOTE: Epoch is in milliseconds
-(dead-jobs/delete-older-than broker-opts 1659090656000)
-;=> true/false
+(dead-jobs/delete-older-than redis-producer 1659090656000)
+(dead-jobs/purge redis-producer)
+;=> true
+```
+
+### RabbitMQ
+```Clojure
+(enqueued-jobs/size rmq-producer "queue-1")
+;=> 9
+
+(dead-jobs/pop rmq-producer)
+;=> {... map of job ...}
+
+(dead-jobs/replay-n-jobs rmq-producer 20)
+;=> 20
+
+(dead-jobs/purge rmq-producer)
+;=> true
 ```
