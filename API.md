@@ -9,8 +9,8 @@ Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs ar
 <table>
 <tr>
   <th>API</th>
-  <th width="20%" align="center">Redis</th>
-  <th width="20%">RabbitMQ</th>
+  <th>Redis</th>
+  <th>RabbitMQ</th>
 </tr>
 
 <tr><td colspan="3"><b>Enqueued Jobs</b></td></tr>
