@@ -61,6 +61,8 @@ Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs ar
     [goose.brokers.redis.broker :as redis]
     [goose.brokers.rmq.broker :as rmq]))
 
+;;; `new-producer` must be used as a broker to APIs, because
+;;; they are used Client-side & need initialization of a broker.
 (def redis-producer (redis/new-producer redis/default-opts))
 (def rmq-producer (rmq/new-producer rmq/default-opts))
 ```
