@@ -22,7 +22,7 @@ Goose uses [Clojure Spec](https://clojure.org/guides/spec) to perform validation
 ;;; Enabling Specs.
 (specs/instrument)
 
-(c/perform-async c/default-opts `incorrect-fn)
+(c/perform-async client-opts `incorrect-fn :foo :bar)
 Execution error - invalid arguments to goose.client/perform-async at (my_ns.clj:7).
 my-app/incorrect-fn - failed: resolve at: [:execute-fn-sym] spec: :goose.specs/fn-sym
 
