@@ -1,3 +1,6 @@
+- [ ] Here's a checklist
+- [ ] Another one
+
 ### Idempotency
 All jobs should be written in an idempotent manner, so that multiple executions are safe.
 
