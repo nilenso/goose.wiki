@@ -9,6 +9,10 @@ We are firm believers in [Murphy's law](https://en.wikipedia.org/wiki/Murphy%27s
   - To achieve ordered execution, one can apply a hack of singular worker process with 1 thread. However, a job failure might still lead to out of order executions
 - [ ] Handlers should not have [side-effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
   - Functions like `:retry-delay-sec-fn-sym`, `:error-handler-fn-sym`, `:return-listener` shouldn't have side-effects
+- [ ] Avoid law of diminishing returns
+  - Higher threads doesn't necessary imply better throughput & Job execution rates
+  - Set the thread-count based on CPU cores & RAM, by trial & error during load-testing
+  - Avoid law of diminishing returns https://blog.rabbitmq.com/posts/2014/04/finding-bottlenecks-with-rabbitmq-3-3/#consumer-utilisation
 - [ ] Configure sane timeouts, retry-limits and back-offs
 - [ ] Set `:graceful-shutdown-sec` to *2x of p90 Job execution times*
   - Graceful shutdown timeout isn't the minimum, but maximum amount of time a worker will wait before shutting down
