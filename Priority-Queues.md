@@ -29,3 +29,6 @@ To handle different types of jobs, Goose allows configuration of custom queues v
 (w/start (assoc worker-opts :queue "high" :threads 10))
 (w/start (assoc worker-opts :queue "low" :threads 2))
 ```
+---
+**Previous: [[Job Lifecycle]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Scheduled Jobs]]**
