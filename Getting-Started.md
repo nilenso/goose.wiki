@@ -61,5 +61,5 @@ Refer to relevant wikis for Broker Config, Worker Config, Scheduling a Job, Erro
 Goose Jobs can be [managed using API](https://github.com/nilenso/goose/wiki/API) as well.
 
 ---
-**Previous: [[Getting Started]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Previous: [[Basic Setup]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 **Next: [[Message Brokers]]**
