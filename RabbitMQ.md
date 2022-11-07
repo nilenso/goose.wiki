@@ -68,3 +68,7 @@ Goose creates a pool of channels for producing/consuming messages from RabbitMQ
       client-opts (assoc c/default-opts :broker rmq-producer)
       worker-opts (assoc w/default-opts :broker rmq-consumer)])
 ```
+
+---
+**Previous: [[Message Brokers]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Redis]]**
