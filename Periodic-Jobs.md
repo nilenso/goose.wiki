@@ -69,3 +69,6 @@ By default, Goose uses System timezone to determine next runtime based on the cr
                  :timezone      timezone}]
   (c/perform-every client-opts cron-opts `my-recurring-fn :static "arg"))
 ```
+---
+**Previous: [[Scheduled Jobs]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)**
