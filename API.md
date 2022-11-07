@@ -136,3 +136,6 @@ Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs ar
 (dead-jobs/purge rmq-producer)
 ;=> true
 ```
+---
+**Previous: [[Middlewares]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Specs]]**
