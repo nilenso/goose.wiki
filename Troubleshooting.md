@@ -19,4 +19,4 @@ When running Goose in Production, you might run into some issues. Here's a playb
 
 ---
 **Previous: [Redis Production Readiness](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Next: [[Reliability]]**
+**Next: [[Glossary]]**
