@@ -24,4 +24,7 @@ We are firm believers in [Murphy's law](https://en.wikipedia.org/wiki/Murphy%27s
     - Alternatively, you can set heartbeat timeout on server side as well
 - [ ] Use [RabbitMQ's Management Plugin](https://www.rabbitmq.com/management.html#getting-started)
 - [ ] Refer to RabbitMQ's official [Production checklist](https://www.rabbitmq.com/production-checklist.html), [utilization](https://blog.rabbitmq.com/posts/2014/04/finding-bottlenecks-with-rabbitmq-3-3/#consumer-utilisation), [monitoring](https://www.rabbitmq.com/monitoring.html) & [planning for upgrades](https://www.rabbitmq.com/upgrade.html) guides once
-  
+
+---
+**Previous: [[Production Readiness]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [Redis](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)**
