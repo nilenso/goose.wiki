@@ -59,3 +59,7 @@ com.nilenso/goose {:mvn/version "0.3.0"}
 Refer to relevant wikis for Broker Config, Worker Config, Scheduling a Job, Error Handling & Retries, Middleware [linked on the home page](https://github.com/nilenso/goose/wiki).
 
 Goose Jobs can be [managed using API](https://github.com/nilenso/goose/wiki/API) as well.
+
+---
+**Previous: [[Getting Started]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Message Brokers]]**
