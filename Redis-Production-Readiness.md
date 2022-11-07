@@ -17,3 +17,6 @@ We are firm believers in [Murphy's law](https://en.wikipedia.org/wiki/Murphy%27s
 | [Redis Cluster](https://redis.io/docs/reference/cluster-spec)<br>(Multi Node) | High availability & Data durability.<br>Not recommended because of<br>frequently changing data. |
 | [Twemproxy](https://github.com/twitter/twemproxy) | Incompatible because it [doesn't<br>support blocking commands](https://github.com/twitter/twemproxy/issues/519). |
 
+---
+**Previous: [RabbitMQ Production Readiness](https://github.com/nilenso/goose/wiki/RabbitMQ-Production-Readiness)** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Troubleshooting]]**
