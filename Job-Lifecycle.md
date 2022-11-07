@@ -1,1 +1,1 @@
-_wip_
+![Goose Job Lifecycle](https://github.com/nilenso/goose/blob/main/diagrams/job-lifecycle/job-lifecycle.png)
