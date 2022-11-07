@@ -27,4 +27,4 @@ We are firm believers in [Murphy's law](https://en.wikipedia.org/wiki/Murphy%27s
 
 ---
 **Previous: [[Production Readiness]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Next: [Redis](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)**
+**Next: [Redis Production Readiness](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)**
