@@ -36,3 +36,6 @@ For jobs to be performed at a desired time, Goose provides 2 options:
 
 (c/perform-in-sec client-opts 300 `my-fn :foo)
 ```
+---
+**Previous: [[Priority Queues]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Periodic Jobs]]**
