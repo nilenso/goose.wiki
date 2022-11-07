@@ -25,3 +25,7 @@ We are firm believers in [Murphy's law](https://en.wikipedia.org/wiki/Murphy%27s
 Prepare your message broker for production usage.
 - [RabbitMQ Production Readiness](https://github.com/nilenso/goose/wiki/RabbitMQ-Production-Readiness)
 - [Redis Production Readiness](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)
+
+---
+**Previous: [[Specs]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [RabbitMQ Production Readiness](https://github.com/nilenso/goose/wiki/RabbitMQ-Production-Readiness)**
