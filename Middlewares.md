@@ -30,3 +30,6 @@ Goose has provision for middlewares which can run before/after execution of a Jo
 ## Nuances
 - Middleware's time will be added to job execution time
 - For client-side middlewares, you can wrap enqueuing function around your middleware
+---
+**Previous: [[Guide to Custom Metrics Backend]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[API]]**
