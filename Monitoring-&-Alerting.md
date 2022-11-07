@@ -55,3 +55,6 @@ StatsD plugin an be configured in following ways:
   ;; clj-statsd uses agents internally. Call (shutdown-agents) to exit the program.
   (shutdown-agents))
 ```
+---
+**Previous: [Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Guide to Custom Metrics Backend]]**
