@@ -119,5 +119,8 @@ Sometimes, workers might crash abruptly & in-progress Jobs might not be complete
       worker (w/start worker-opts)
       failed-jobs-worker (w/start (assoc worker-opts :threads 2
                                                      :queue "my-retry-queue"))])
-
 ```
+
+---
+**Previous: [[Periodic Jobs]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)**
