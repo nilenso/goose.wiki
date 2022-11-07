@@ -16,3 +16,7 @@ When running Goose in Production, you might run into some issues. Here's a playb
 - A Job might be causing process crashes
 - To find the Poison Job, track `jobs.recovered` metric & look for `:function` tag
   - If a Job causes workers to crash repeatedly, it'll be recovered & tagged by Goose
+
+---
+**Previous: [Redis Production Readiness](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Reliability]]**
