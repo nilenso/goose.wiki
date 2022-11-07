@@ -8,3 +8,6 @@ Go through these steps to implement a Metric Backend plugin:
 - `gauge`, `increment` & `timing` functions correspond to standard data types of metrics
   - They take a `key`, `value in the context of the data type` & `a map of tags`
   - Publish metrics to your backend or store it in-memory for scraping by metrics server
+---
+**Previous: [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Middlewares]]**
