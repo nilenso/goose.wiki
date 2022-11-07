@@ -17,5 +17,5 @@ List of internal/external terms used by Goose & their meanings
 | Poison Job | A Job that causes a vicious cycle of<br>`execution -> crash -> recovery -> execution ->...` |
 
 ---
-**Previous: [[Reliability]]**
+**Previous: [[Troubleshooting]]**
 
