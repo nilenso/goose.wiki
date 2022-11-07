@@ -16,5 +16,6 @@ List of internal/external terms used by Goose & their meanings
 | Orphan Job<br>Abandoned Job | In-progress/Executing Jobs when a worker crashes.<br>They're recovered by a different worker process. |
 | Poison Job | A Job that causes a vicious cycle of<br>`execution -> crash -> recovery -> execution ->...` |
 
-
+---
+**Previous: [[Reliability]]**
 
