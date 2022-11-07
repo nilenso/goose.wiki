@@ -8,3 +8,7 @@ An elaborate guide will take a while to create. For now, please go through the h
 - The data structure for each type of Job must keep efficiency of consumption in mind
 - `start-worker` starts a process that dequeues jobs & executes them
 - Depending on the broker, a worker will have to perform additional tasks including, but not limited to: enqueue scheduled & periodic jobs due for execution, retry failed jobs, replay orphan jobs, etc.
+
+---
+**Previous: [[Redis]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Job Lifecycle]]**
