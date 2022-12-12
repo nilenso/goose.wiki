@@ -10,7 +10,7 @@ The client serializes a function, it's args & other options like retry, schedule
 
 A pluggable store that facilitates transfers between client & worker.
 
-Goose natively supports RabbitMQ & Redis. Users can integrate their implementation a broker on top of Amazon SQS, Postgres, etc. as well.
+Goose natively supports RabbitMQ & Redis. Users can integrate their implementation of a broker on top of Amazon SQS, Postgres, etc. as well.
 
 ## Worker
 
