@@ -7,6 +7,9 @@ We are firm believers in [Murphy's law](https://en.wikipedia.org/wiki/Murphy%27s
   - You need not configure anything for this
 - [ ] Goose is designed as a reliable job processor. However, Redis being an in-memory cache, unexpected restarts can cause data loss
   - Based on the nature of Jobs, choose Redis architecture based from following options:
+- [ ] Set `maxmemory-policy noeviction` in redis.conf so Redis doesn't drop any jobs silently
+
+
 
 | Redis Storage<br>Strategy | Trade-Off   |
 | --------------------------- | ----------- |
