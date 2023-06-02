@@ -1,6 +1,6 @@
 Goose natively supports StatsD Metrics Backend. Users might be using a different backend like Prometheus, metrics.clojure, etc. We've provided an option to integrate a custom metric backend.
 
-As a start, refer implementation of [StatsD](https://github.com/nilenso/goose/tree/main/src/goose/brokers/redis).
+As a start, refer to the implementation of [StatsD](https://github.com/nilenso/goose/blob/main/src/goose/metrics/statsd.clj).
 
 Go through these steps to implement a Metric Backend plugin:
 - Implement all functions of [Metrics Protocol](https://github.com/nilenso/goose/blob/0.3.0/src/goose/metrics.clj#L27)
