@@ -17,6 +17,7 @@ Goose is a *Reliable, Pluggable & Scalable* background job processing library fo
 - [[Middlewares]]
 - [[API]]
 - [[Specs]]
+- [[Serializing Custom data-types]]
 - [[Production Readiness]]
   - [RabbitMQ](https://github.com/nilenso/goose/wiki/RabbitMQ-Production-Readiness)
   - [Redis](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)
