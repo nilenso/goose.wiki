@@ -27,5 +27,5 @@ Prepare your message broker for production usage.
 - [Redis Production Readiness](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)
 
 ---
-**Previous: [[Specs]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Previous: [[Serializing Custom data-types]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 **Next: [RabbitMQ Production Readiness](https://github.com/nilenso/goose/wiki/RabbitMQ-Production-Readiness)**
