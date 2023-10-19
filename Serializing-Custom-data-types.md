@@ -2,7 +2,7 @@ Goose serializes data using [taoensso/nippy](https://github.com/taoensso/nippy).
 
 - Choose a unique identifier for your data type, to serve as a bookmark for encoding and decoding.
 - Convert your custom data into one of the [many standard data types supported by Nippy](https://github.com/taoensso/nippy/wiki/1-Getting-started#deserializing).
-- Use nippy to encode and decode this transformed data.
+- Use Nippy to encode and decode this transformed data.
 - Convert the native data back to your custom data.
 - Ensure that Nippy extension is initialized on both Client and Worker.
 
@@ -18,7 +18,7 @@ Goose serializes data using [taoensso/nippy](https://github.com/taoensso/nippy).
 
 (nippy/extend-freeze
   Person
-  :my-ns.Person ; A unique identifier for nippy.
+  :my-ns.Person ; A unique identifier for Nippy.
   [x data-out]
   ;; Convert data into a map.
   (let [native-data {:fname (:fname x) :lname (:lname x)}]
@@ -26,7 +26,7 @@ Goose serializes data using [taoensso/nippy](https://github.com/taoensso/nippy).
     (nippy/freeze-to-out! data-out native-data)))
 
 (nippy/extend-thaw
-  :my-ns.Person
+  :my-ns.Person ; Reuse same identifier for decoding.
   [data-input]
   ;; Decode native data using nippy.
   (let [x (nippy/thaw-from-in! data-input)]
@@ -59,7 +59,7 @@ Goose serializes data using [taoensso/nippy](https://github.com/taoensso/nippy).
   (nippy/thaw (nippy/freeze faststruct-data)))
 ```
 
-If you are unable to serialize your custom data-types, feel free to create a `query/usage` issue on either Nippy or Goose's Github.\
+If you are unable to serialize your custom data types, feel free to create a `query/usage` issue on either Nippy or Goose's Github.\
 For immediate support, ping us on [#goose @Clojurians slack](https://clojurians.slack.com/channels/goose).
 
 ---
