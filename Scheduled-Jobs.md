@@ -38,4 +38,4 @@ For jobs to be performed at a desired time, Goose provides 2 options:
 ```
 ---
 **Previous: [[Priority Queues]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Next: [[Periodic Jobs]]**
+**Next: [[Batch Jobs]]**
