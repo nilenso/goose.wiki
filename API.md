@@ -30,6 +30,10 @@ Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs ar
 <tr><td><code>delete</code></td><td align="center">✅</td><td align="center">❌</td></tr>
 <tr><td><code>purge</code></td><td align="center">✅</td><td align="center">❌</td></tr>
 
+<tr><td colspan="3"><b>Batch Jobs</b></td></tr>
+<tr><td><code>status</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+<tr><td><code>delete</code></td><td align="center">✅</td><td align="center">❌</td></tr>
+
 <tr><td colspan="3"><b>Periodic/Cron Jobs</b></td></tr>
 <tr><td><code>size</code></td><td align="center">✅</td><td align="center">❌</td></tr>
 <tr><td><code>find-by-name</code></td><td align="center">✅</td><td align="center">❌</td></tr>
@@ -92,6 +96,13 @@ Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs ar
 ```Clojure
 (let [scheduled-job (scheduled-jobs/find-by-id redis-producer "6f606a70-667d-4401-a171-845e0c971b7e")]
   (scheduled-jobs/prioritise-execution redis-producer scheduled-job))
+```
+
+> Batch Jobs
+```Clojure
+(let [batch-id "f0e2dbd8-6390-4c09-9e61-fcbca8cc1c03"]
+  (batch-jobs/status redis-producer batch-id)
+  (batch-jobs/delete redis-producer batch-id))
 ```
 
 > Periodic/Cron Jobs
