@@ -3,7 +3,7 @@ Goose natively supports RabbitMQ & Redis Message Brokers. Due to infra-layer con
 As a start, refer to implementations of [RabbitMQ](https://github.com/nilenso/goose/tree/main/src/goose/brokers/rmq) & [Redis](https://github.com/nilenso/goose/tree/main/src/goose/brokers/redis).
 
 An elaborate guide will take a while to create. For now, please go through the high-level steps required to implement a Message Broker:
-- Implement all functions of [Broker protocol](https://github.com/nilenso/goose/blob/0.3.0/src/goose/broker.clj#L4) which are feasible by your Message Broker
+- Implement all functions of [Broker protocol](https://github.com/nilenso/goose/blob/0.4.0/src/goose/broker.clj#L4) which are feasible by your Message Broker
 - `enqueue`, `schedule` & `register-cron` take a Job, serialize it and produce to broker
 - The data structure for each type of Job must keep efficiency of consumption in mind
 - `start-worker` starts a process that dequeues jobs & executes them

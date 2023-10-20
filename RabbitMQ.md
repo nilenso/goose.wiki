@@ -10,7 +10,7 @@ Goose uses [Langohr](https://github.com/michaelklishin/langohr) for connecting t
 
 ## Replication
 
-In order to replicate job data in a cluster of RabbitMQ, specify a quorum queue via `:queue-type` key. Acceptable queue types are [classic](https://github.com/nilenso/goose/blob/0.3.0/src/goose/brokers/rmq/queue.clj#L9) & [quorum](https://github.com/nilenso/goose/blob/0.3.0/src/goose/brokers/rmq/queue.clj#L12)
+In order to replicate job data in a cluster of RabbitMQ, specify a quorum queue via `:queue-type` key. Acceptable queue types are [classic](https://github.com/nilenso/goose/blob/0.4.0/src/goose/brokers/rmq/queue.clj#L9) & [quorum](https://github.com/nilenso/goose/blob/0.4.0/src/goose/brokers/rmq/queue.clj#L12)
 
 ## Publisher Confirms
 
@@ -22,7 +22,7 @@ We recommend `sync` strategy with backoff+retries as they'll handle 90% use-case
 
 ## Return Listener
 
-Due to manual deletion of queues, some messages might be unroutable and can be handled via `:return-listener` key. If a return-listener isn't defined, these messages will be dropped silently. Goose [wraps Langohr's return listener](https://github.com/nilenso/goose/blob/0.3.0/src/goose/brokers/rmq/return_listener.clj#L10) which has 6 params & creates a map of them which gets passed to user's handler.
+Due to manual deletion of queues, some messages might be unroutable and can be handled via `:return-listener` key. If a return-listener isn't defined, these messages will be dropped silently. Goose [wraps Langohr's return listener](https://github.com/nilenso/goose/blob/0.4.0/src/goose/brokers/rmq/return_listener.clj#L10) which has 6 params & creates a map of them which gets passed to user's handler.
 
 ## Shutdown Listener
 

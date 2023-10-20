@@ -10,10 +10,10 @@
 
 ```Clojure
 ;;; Clojure CLI/deps.edn
-com.nilenso/goose {:mvn/version "0.3.0"}
+com.nilenso/goose {:mvn/version "0.4.0"}
 
 ;;; Leiningen/Boot
-[com.nilenso/goose "0.3.0"]
+[com.nilenso/goose "0.4.0"]
 ```
 
 ### Enqueuing a job

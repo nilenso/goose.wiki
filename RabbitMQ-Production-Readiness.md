@@ -4,7 +4,7 @@ We are firm believers in [Murphy's law](https://en.wikipedia.org/wiki/Murphy%27s
   - Refer to all the settings in the [RabbitMQ Message Broker wiki](https://github.com/nilenso/goose/wiki/RabbitMQ)
   - In `:settings`, `:automatically-recover` is set to true by default. Never set it to false
   - Use a [RabbitMQ cluster](https://www.rabbitmq.com/clustering.html) for higher resiliency & reliability
-  - When using cluster, replicate messages by using [quorum queues](https://cljdoc.org/d/com.nilenso/goose/0.3.0/api/goose.brokers.rmq.queue#quorum) via `:queue-type` config
+  - When using cluster, replicate messages by using [quorum queues](https://cljdoc.org/d/com.nilenso/goose/0.4.0/api/goose.brokers.rmq.queue#quorum) via `:queue-type` config
     - Ensure if replication-factor isn't greater than number of nodes, else it'll be set to cluster size
   - When initializing Producer, configure the channel-count based on expected enqueue-rate
     - Goose defaults to 5 channels, if not configured

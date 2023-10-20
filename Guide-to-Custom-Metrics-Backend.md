@@ -3,7 +3,7 @@ Goose natively supports StatsD Metrics Backend. Users might be using a different
 As a start, refer to the implementation of [StatsD](https://github.com/nilenso/goose/blob/main/src/goose/metrics/statsd.clj).
 
 Go through these steps to implement a Metric Backend plugin:
-- Implement all functions of [Metrics Protocol](https://github.com/nilenso/goose/blob/0.3.0/src/goose/metrics.clj#L27)
+- Implement all functions of [Metrics Protocol](https://github.com/nilenso/goose/blob/0.4.0/src/goose/metrics.clj#L27)
 - `enabled?` returns `Truthy` if metrics are enabled, `Falsy` otherwise
 - `gauge`, `increment` & `timing` functions correspond to standard data types of metrics
   - They take a `key`, `value in the context of the data type` & `a map of tags`

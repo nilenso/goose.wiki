@@ -1,4 +1,4 @@
-For jobs to be performed recurringly at a fixed interval, Goose provides Periodic Jobs aka Cron Jobs: [`perform-every`](https://cljdoc.org/d/com.nilenso/goose/0.3.0/api/goose.client#perform-every)
+For jobs to be performed recurringly at a fixed interval, Goose provides Periodic Jobs aka Cron Jobs: [`perform-every`](https://cljdoc.org/d/com.nilenso/goose/0.4.0/api/goose.client#perform-every)
 
 ## Difference between Periodic & one-off Jobs
 
