@@ -1,6 +1,6 @@
-Goose exposes APIs to manage Async, Scheduled, Periodic & Dead Jobs. The APIs are in the form of functions.
+Goose exposes APIs to manage Async, Scheduled, Periodic, Batch & Dead Jobs. The APIs are in the form of functions.
 
-> **Note**: APIs are meant to be used manually & under supervision. Some operations are not scalable and should not be used in an automated fashion as part of an unsupervised script.
+> **Note**: APIs are meant to be used manually & under supervision. Some operations are not scalable and should not be used in an unsupervised fashion as part of an automated script.
 
 ## List of all APIs
 - Find/Update/Delete APIs aren't feasible in RabbitMQ because you cannot traverse a queue
