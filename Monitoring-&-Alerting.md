@@ -5,12 +5,12 @@ For Prometheus, or other metrics backends, a plugin can be injected by [followin
 ## List of all Metrics
 | Metric                      | Type   | Description |
 | --------------------------- | ------ | --- |
-| enqueued.\<my-queue\>.count | gauge  | Count of jobs in `my-queue` |
-| total_enqueued.count        | gauge  | Total count of all jobs |
-| scheduled_queue.count       | gauge  | Count of scheduled jobs |
+| enqueued_jobs.\<my-queue\>.count | gauge  | Count of jobs in `my-queue` |
+| total_enqueued_jobs.count   | gauge  | Total count of all jobs |
+| scheduled_jobs.count        | gauge  | Count of scheduled jobs |
 | batches.count               | gauge  | Count of batches |
 | periodic_jobs.count         | gauge  | Count of cron jobs |
-| dead_queue.count            | gauge  | Count of dead jobs |
+| dead_jobs.count             | gauge  | Count of dead jobs |
 | jobs.processed              | count  | Count of processed jobs |
 | jobs.succeeded              | count  | Count of successful jobs |
 | jobs.failed                 | count  | Count of failed jobs |
