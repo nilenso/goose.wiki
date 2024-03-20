@@ -50,7 +50,7 @@ By default, Goose uses System timezone to determine next runtime based on the cr
 
 - The most frequently a job can be scheduled with the crontab format is every minute.
   - If you want to run jobs more frequently, say every 20 seconds, you can do that via a *meta periodic job* that runs every minute & *schedules jobs* to run in 20, 40, 60 seconds
-- If Goose workers are offline for a long time, many Periodic Job executions will not be skipped. When a worker comes back online, it will backfill only 1 Job, instead of n missed Jobs
+- If Goose workers are offline for a long time, Periodic Jobs due for execution for that duration will be skipped. When a worker comes back online, it will backfill only 1 Job, instead of n missed Jobs
   - Periodic Jobs must be resilient to skipped executions. We recommend keeping them cron-schedule agnostic. Instead of processing data for last 1 unit, it must handle *last n unprocessed units*
 - Periodic Jobs args are static & defined at time of registration. They can be updated by re-registering
   - However, at runtime, the arguments will be static
