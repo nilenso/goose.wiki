@@ -6,7 +6,7 @@ Currently console supports view of job stats (in homepage) and tweaking enqueued
 
 ![Image of Console homepage for Redis broker](https://github.com/nilenso/goose/assets/36623306/94c609db-2156-481e-bdf7-5a724e29f8c3)
 
-## Console-opts:
+## console-opts:
 
 - `route-prefix` (string):
     - It specifies the base url path to be used for matching and handling console routes.
