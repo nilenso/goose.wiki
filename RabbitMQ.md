@@ -1,6 +1,6 @@
 > **NOTE**: Minimum version is 3.9.0, because Delayed Message Plugin doesn't support RabbitMQ below that.
 
-RabbitMQ Message Broker doesn't support [[Periodic Jobs]] & [some Job management APIs](https://github.com/nilenso/goose/wiki/API) of Goose.
+RabbitMQ Message Broker doesn't support [[Batch Jobs]] [[Periodic Jobs]] & [some Job management APIs](https://github.com/nilenso/goose/wiki/API) of Goose.
 
 RabbitMQ opts need `:settings`, `:queue-type`, `:publisher-confirms`, `:return-listener` & `:shutdown-listener`.
 
