@@ -1,4 +1,4 @@
-Goose Console is a web interface that provides visual representation and control over its job management features.
+Goose console is a web interface that provides visual representation and control over its job management features.
 
 Currently console supports view of job stats (in homepage) and tweaking enqueued jobs for both brokers. 
 
