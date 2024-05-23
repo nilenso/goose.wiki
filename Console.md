@@ -1,7 +1,6 @@
 Goose console is a web interface that provides visual representation and control over its job management features.
 
-Currently console supports view of job stats (in homepage) and tweaking enqueued jobs for both brokers. 
-
+Currently console supports job stats view and tweaking enqueued jobs for both brokers. 
 
 
 ![Image of Console homepage for Redis broker](https://github.com/nilenso/goose/assets/36623306/94c609db-2156-481e-bdf7-5a724e29f8c3)
@@ -9,15 +8,17 @@ Currently console supports view of job stats (in homepage) and tweaking enqueued
 ## console-opts
 
 - `route-prefix` (string):
-    - It specifies the base url path to be used for matching and handling console routes.
+    - Specifies the base url path to be used for matching and handling console routes.
     - This base path will be prepended to all console route paths handled by the app-handler function
-    - It should not include a trailing slash at the end
+    - Should not include a trailing slash at the end
     - Example: `route-prefix`  set to `"/console"`, the enqueued endpoint will be accessible at path `/console/enqueued`
+
 - `broker` (map):
-    - The Goose broker implementation, either for Redis or RabbitMQ.
+    - Broker implementing [[goose.broker/Broker]] protocol.
     - Example: (redis/new-producer redis/default-opts)
+
 - `app-name` (string):
-    - Name of the application using Goose to be displayed in Navbar of UI.
+    - Name of the application using Goose to be displayed in Navigation bar of UI.
     - Example: "Goose client"
 
 
