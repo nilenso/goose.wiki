@@ -14,7 +14,7 @@ Currently console supports job stats view and tweaking enqueued jobs for both br
     - Example: `route-prefix`  set to `"/console"`, the enqueued endpoint will be accessible at path `/console/enqueued`
 
 - `broker` (map):
-    - Broker implementing [[goose.broker/Broker]] protocol.
+    - Broker implementing `goose.broker/Broker` protocol.
     - Example: (redis/new-producer redis/default-opts)
 
 - `app-name` (string):
