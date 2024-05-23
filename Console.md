@@ -18,7 +18,7 @@ Currently console supports job stats view and tweaking enqueued jobs for both br
     - Example: (redis/new-producer redis/default-opts)
 
 - `app-name` (string):
-    - Name of the application using Goose to be displayed in Navigation bar of UI.
+    - Name to be displayed in Navigation bar of UI.
     - Example: "Goose client"
 
 
