@@ -1,6 +1,6 @@
 Goose console is a web interface that provides visual representation and control over its job management features.
 
-Currently console supports job stats view and tweaking enqueued jobs for both brokers. 
+Currently console supports display of job stats and tweaking enqueued jobs for both brokers. 
 
 
 ![Image of Console homepage for Redis broker](https://github.com/nilenso/goose/assets/36623306/94c609db-2156-481e-bdf7-5a724e29f8c3)
