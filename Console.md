@@ -2,10 +2,11 @@ Goose console is a web interface that provides visual representation and control
 
 Currently console supports display of job stats and tweaking enqueued jobs for both brokers. 
 
+<img width="1404" alt="image" src="https://github.com/nilenso/goose/assets/36623306/422a564f-d5e8-4d9d-969f-9e2faf503e44">
 
-![Image of Console homepage for Redis broker](https://github.com/nilenso/goose/assets/36623306/94c609db-2156-481e-bdf7-5a724e29f8c3)
 
-## console-opts
+
+## console-opts:
 
 - `route-prefix` (string):
     - Specifies the base url path to be used for matching and handling console routes.
@@ -15,12 +16,11 @@ Currently console supports display of job stats and tweaking enqueued jobs for b
 
 - `broker` (map):
     - Broker implementing `goose.broker/Broker` protocol.
-    - Example: (redis/new-producer redis/default-opts)
+    - Example: `(redis/new-producer redis/default-opts)`
 
 - `app-name` (string):
     - Name to be displayed in Navigation bar of UI.
-    - Example: "Goose client"
-
+    - Example: `"Goose Console"`
 
 ## Usage
 
@@ -32,7 +32,6 @@ Currently console supports display of job stats and tweaking enqueued jobs for b
     [compojure.route :as route]
     [goose.brokers.redis.broker :as redis]
     [goose.console :as console]
-
     [ring.adapter.jetty :as jetty]))
 
 (defonce server (atom nil))
@@ -41,9 +40,7 @@ Currently console supports display of job stats and tweaking enqueued jobs for b
 
 (defroutes goose-routes
            (context "/goose" []
-                    (partial console/app-handler {:broker       redis-producer
-                                                  :app-name     "Goose's client"
-                                                  :route-prefix "/goose"}))
+                    (partial console/app-handler (assoc console/default-console-opts :broker redis-producer))
            (route/not-found "<h1>Page not found </h1>"))
 
 (defn start-server []
@@ -55,6 +52,8 @@ Currently console supports display of job stats and tweaking enqueued jobs for b
     (.stop s)
     (println s "Stopped")))
 ```
+
+After executing `(start-server)`, check Goose Console at http://localhost:3000/goose/
 
 ---
 **Previous: [[API]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
