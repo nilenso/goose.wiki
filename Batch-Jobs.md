@@ -62,4 +62,4 @@ Follow these steps to configure a batch:
 ```
 ---
 **Previous: [[Scheduled Jobs]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Next: [[Periodic Jobs]]**
+**Next: [[Cron Jobs]]**
