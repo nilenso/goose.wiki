@@ -1,4 +1,4 @@
-Goose exposes APIs to manage Async, Scheduled, Periodic, Batch & Dead Jobs. The APIs are in the form of functions.
+Goose exposes APIs to manage Async, Scheduled, Cron, Batch & Dead Jobs. The APIs are in the form of functions.
 
 > **Note**: APIs are meant to be used manually & under supervision. Some operations are not scalable and should not be used in an unsupervised fashion as part of an automated script.
 
@@ -34,7 +34,7 @@ Goose exposes APIs to manage Async, Scheduled, Periodic, Batch & Dead Jobs. The 
 <tr><td><code>status</code></td><td align="center">✅</td><td align="center">❌</td></tr>
 <tr><td><code>delete</code></td><td align="center">✅</td><td align="center">❌</td></tr>
 
-<tr><td colspan="3"><b>Periodic/Cron Jobs</b></td></tr>
+<tr><td colspan="3"><b>Cron Jobs</b></td></tr>
 <tr><td><code>size</code></td><td align="center">✅</td><td align="center">❌</td></tr>
 <tr><td><code>find-by-name</code></td><td align="center">✅</td><td align="center">❌</td></tr>
 <tr><td><code>delete</code></td><td align="center">✅</td><td align="center">❌</td></tr>
@@ -105,14 +105,14 @@ Goose exposes APIs to manage Async, Scheduled, Periodic, Batch & Dead Jobs. The 
   (batch-jobs/delete redis-producer batch-id))
 ```
 
-> Periodic/Cron Jobs
+> Cron Jobs
 ```Clojure
-(cron-jobs/find-by-name redis-producer "my-periodic-job")
+(cron-jobs/find-by-name redis-producer "my-cron-job")
 ;=> {... map of cron entry ...}
 
 ;; Cron Jobs can be updated by re-registering a cron-entry using `goose.client/perform-every`
 
-(cron-jobs/delete redis-producer "my-periodic-job")
+(cron-jobs/delete redis-producer "my-cron-job")
 ;=> true
 ```
 
