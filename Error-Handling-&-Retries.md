@@ -122,5 +122,5 @@ Sometimes, workers might crash abruptly & in-progress Jobs might not be complete
 ```
 
 ---
-**Previous: [[Periodic Jobs]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Previous: [[Cron Jobs]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 **Next: [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)**
