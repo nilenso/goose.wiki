@@ -56,5 +56,5 @@ Currently console supports display of job stats and tweaking enqueued jobs for b
 After executing `(start-server)`, check Goose Console at http://localhost:3000/goose/
 
 ---
-**Previous: [[API]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Next: [[Specs]]**
+**Previous: [[Guide to Message Broker Integration]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Next: [[Job Lifecycle]]**
