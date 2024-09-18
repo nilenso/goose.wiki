@@ -10,7 +10,7 @@ Goose is a *Reliable, Pluggable & Scalable* background job processing library fo
 - [[Priority Queues]]
 - [[Scheduled Jobs]]
 - [[Batch Jobs]]
-- [[Periodic Jobs]]
+- [[Cron Jobs]]
 - [Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
 - [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)
   - [[Guide to Custom Metrics Backend]]
