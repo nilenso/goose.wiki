@@ -6,6 +6,7 @@ Goose is a *Reliable, Pluggable & Scalable* background job processing library fo
   - [[RabbitMQ]]
   - [[Redis]]
   - [[Guide to Message Broker Integration]]
+- [[Console]]
 - [[Job Lifecycle]]
 - [[Priority Queues]]
 - [[Scheduled Jobs]]
