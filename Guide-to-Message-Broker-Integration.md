@@ -11,4 +11,4 @@ An elaborate guide will take a while to create. For now, please go through the h
 
 ---
 **Previous: [[Redis]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Next: [[Job Lifecycle]]**
+**Next: [[Console]]**
