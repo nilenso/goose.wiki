@@ -2,7 +2,8 @@ Goose console is a web interface that provides visual representation and control
 
 Currently console supports display of job stats and tweaking enqueued jobs for both brokers. 
 
-<img width="1404" alt="image" src="https://github.com/nilenso/goose/assets/36623306/422a564f-d5e8-4d9d-969f-9e2faf503e44">
+<img width="1190" alt="image" src="https://github.com/user-attachments/assets/328aa779-6b39-4a6b-863e-b2737dc08795">
+
 
 
 
