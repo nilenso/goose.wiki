@@ -1,8 +1,8 @@
-For jobs to be performed recurringly at a fixed interval, Goose provides Periodic Jobs aka Cron Jobs: [`perform-every`](https://cljdoc.org/d/com.nilenso/goose/0.4.0/api/goose.client#perform-every)
+For jobs to be performed recurringly at a fixed interval, Goose provides Cron Jobs (aka Periodic Jobs): [`perform-every`](https://cljdoc.org/d/com.nilenso/goose/0.5.3/api/goose.client#perform-every)
 
-## Difference between Periodic & one-off Jobs
+## Difference between Cron & one-off Jobs
 
-Periodic Job is different from Async/Scheduled jobs in following ways:
+Cron Job is different from Async/Scheduled jobs in following ways:
 <table>
 <tr>
   <th width="50%"><code>perform-every</code></th>
@@ -35,11 +35,11 @@ Periodic Job is different from Async/Scheduled jobs in following ways:
 </tr>
 </table>
 
-Once a Periodic Job is due for execution, it is enqueued & executed. In case of a failure, a Periodic Job is retried like any normal Job. That means, there might be of more than 1 Periodic Jobs running at same time with same args if *delayed retry-time* coincides with *cron-schedule time*. You can configure either the function logic or [`:retry-opts`](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries) to avoid this scenario.
+Once a Cron Job is due for execution, it is enqueued & executed. In case of a failure, a Cron Job is retried like any normal Job. That means, there might be of more than 1 Cron Jobs running at same time with same args if *delayed retry-time* coincides with *cron-schedule time*. You can configure either the function logic or [`:retry-opts`](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries) to avoid this scenario.
 
 ## Timezone
 
-By default, Goose uses System timezone to determine next runtime based on the cron expression. Many-a-times, Goose workers might be running in a different timezone than application users. Periodic Jobs have a provision for `:timezone` so that cron expressions can be written in user's timezones without addition/subtraction of time.
+By default, Goose uses System timezone to determine next runtime based on the cron expression. Many-a-times, Goose workers might be running in a different timezone than application users. Cron Jobs have a provision for `:timezone` so that cron expressions can be written in user's timezones without addition/subtraction of time.
 
 ```Clojure
 ;;; Acceptable timezone values
@@ -49,19 +49,19 @@ By default, Goose uses System timezone to determine next runtime based on the cr
 ## Limitations
 
 - The most frequently a job can be scheduled with the crontab format is every minute.
-  - If you want to run jobs more frequently, say every 20 seconds, you can do that via a *meta periodic job* that runs every minute & *schedules jobs* to run in 20, 40, 60 seconds
-- If Goose workers are offline for a long time, Periodic Jobs due for execution for that duration will be skipped. When a worker comes back online, it will backfill only 1 Job, instead of n missed Jobs
-  - Periodic Jobs must be resilient to skipped executions. We recommend keeping them cron-schedule agnostic. Instead of processing data for last 1 unit, it must handle *last n unprocessed units*
-- Periodic Jobs args are static & defined at time of registration. They can be updated by re-registering
+  - If you want to run jobs more frequently, say every 20 seconds, you can do that via a *meta cron job* that runs every minute & *schedules jobs* to run in 20, 40, 60 seconds
+- If Goose workers are offline for a long time, Cron Jobs due for execution for that duration will be skipped. When a worker comes back online, it will backfill only 1 Job, instead of n missed Jobs
+  - Cron Jobs must be resilient to skipped executions. We recommend keeping them cron-schedule agnostic. Instead of processing data for last 1 unit, it must handle *last n unprocessed units*
+- Cron Jobs args are static & defined at time of registration. They can be updated by re-registering
   - However, at runtime, the arguments will be static
   - To have `Dynamic Args` per execution, function must have logic to fetch them
 
 ## Usage
 ```Clojure
-(ns periodic-jobs
+(ns cron-jobs
   (:require [goose.client :as c]))
 
-(let [name "my-periodic-job"
+(let [name "my-cron-job"
       cron-schedule "*/5 * * * *" ; Runs every 5 mins.
       timezone "US/Pacific" ; Defaults to System timezone if not mentioned.
       cron-opts {:cron-name     name
