@@ -27,7 +27,7 @@ For Prometheus, or other metrics backends, a plugin can be injected by [followin
 
 
 ## Configuring StatsD
-StatsD plugin an be configured in following ways:
+StatsD plugin can be configured in following ways:
 | Key            | Description |
 | -------------- | --- |
 | `:enabled?`    | Boolean flag for enabling/disabling metrics |
