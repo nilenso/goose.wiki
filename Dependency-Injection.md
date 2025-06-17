@@ -1,8 +1,6 @@
-# Managing Stateful Dependencies in Goose Jobs
-
 When working with background jobs in Goose, a common requirement is providing stateful dependencies, such as database connections or caches, to your job functions. This document outlines the recommended and alternative patterns for dependency injection.
 
-## Injection using Middlewares (Recommended)
+# Injection using Middlewares (Recommended)
 
 We recommend using a custom middleware for passing dependencies to job functions. This approach maintains clear function signatures and avoids global state. The middleware intercepts a job before execution and appends or prepends the necessary dependency to the job function's argument list.
 
@@ -35,11 +33,11 @@ When you enqueue a job, you do so without the dependency argument:
 (client/perform-async `my-task arg-1 arg-2)
 ```
 
-## Alternative Approaches
+# Alternative Approaches
 
 While middleware is the preferred pattern, there are other methods you might consider.
 
-### Dynamic Bindings
+## Dynamic Bindings
 
 An alternative is to use dynamic bindings to make the dependency available throughout the job execution.
 
@@ -56,7 +54,7 @@ An alternative is to use dynamic bindings to make the dependency available throu
 
 With this middleware in place, your job function (`my-task`) can access the database connection through the `*database*` var without it being passed as an explicit argument. This can simplify the function signature, but relies on the convention of using dynamic vars.
 
-### Global State (Use with Caution)
+## Global State (Use with Caution)
 
 Another method is to set the dependency in a globally accessible `var` or `atom` when your application components initialise.
 
