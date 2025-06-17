@@ -2,6 +2,7 @@ Goose is a *Reliable, Pluggable & Scalable* background job processing library fo
 
 - [[Basic Setup]]
 - [[Getting Started]]
+- [[Dependency Injection]]
 - [[Message Brokers]]
   - [[RabbitMQ]]
   - [[Redis]]
