@@ -17,7 +17,7 @@ Consider a job that requires a database connection. You can create a middleware 
   (let [worker-opts (assoc w/default-opts
                            :broker     consumer
                            :middleware (comp ; top to bottom in first-in-last-out order.
-                                        some-other-middleware
+                                        (some-other-middleware)
                                         (inject-db db))]
     (w/start worker-opts)))
 ```
