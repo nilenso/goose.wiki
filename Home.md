@@ -2,28 +2,32 @@ Goose is a *Reliable, Pluggable & Scalable* background job processing library fo
 
 - [[Basic Setup]]
 - [[Getting Started]]
-- [[Dependency Injection]]
-- [[Message Brokers]]
-  - [[RabbitMQ]]
-  - [[Redis]]
-  - [[Guide to Message Broker Integration]]
-- [[Console]]
 - [[Job Lifecycle]]
+- [[Dependency Injection]]
+- [[Error Handling & Retries]]
+- [[Console]]
+- [[Glossary]]
+
+# Job Management & Scheduling
+
 - [[Priority Queues]]
 - [[Scheduled Jobs]]
 - [[Batch Jobs]]
 - [[Cron Jobs]]
-- [Error Handling & Retries](https://github.com/nilenso/goose/wiki/Error-Handling-&-Retries)
-- [Monitoring & Alerting](https://github.com/nilenso/goose/wiki/Monitoring-&-Alerting)
-  - [[Guide to Custom Metrics Backend]]
+
+# Advanced Features & Extensibility
+
 - [[Middlewares]]
-- [[API]]
-- [[Specs]]
+- [[Message Brokers]]
+  - [[RabbitMQ]]
+  - [[Redis]]
+  - [[Guide to Message Broker Integration]]
+- [[Monitoring & Alerting]]
+  - [[Guide to Custom Metrics Backend]]
 - [[Serializing Custom data-types]]
+- [[Specs]]
+- [[API]]
 - [[Production Readiness]]
   - [RabbitMQ](https://github.com/nilenso/goose/wiki/RabbitMQ-Production-Readiness)
   - [Redis](https://github.com/nilenso/goose/wiki/Redis-Production-Readiness)
 - [[Troubleshooting]]
-
-## Low-level Details
-- [[Glossary]]
